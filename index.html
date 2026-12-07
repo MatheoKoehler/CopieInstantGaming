@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link href="./src/style/style.css" rel="stylesheet" />
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
+
+		<title>Instant gaming</title>
+	</head>
+	<body>
+		<header class="header-container">
+			<a href="/index.html" title="Accueil">
+				<img class="logo-ig" alt="Logo Instant Gaming" src="/src/images/logo-instant-gaming.svg" />
+			</a>
+			<div class="menu">
+				<nav class="secondary-menu">
+					<button class="secondary-menu-button">
+						<a class="secondary-menu-link" href="https://www.instant-gaming.com/fr/tendances/"> Tendances </a>
+					</button>
+
+					<button class="secondary-menu-button">
+						<a class="secondary-menu-link" href="https://www.instant-gaming.com/fr/precommandes/"> Précommandes </a>
+					</button>
+
+					<button class="secondary-menu-button">
+						<a class="secondary-menu-link" href="https://www.instant-gaming.com/fr/prochaines-sorties/"> Prochaines sorties </a>
+					</button>
+
+					<button class="secondary-menu-button">
+						<a class="secondary-menu-link" href="https://www.instant-gaming.com/fr/blog/"> Blog </a>
+					</button>
+
+					<button class="secondary-menu-button">
+						<a class="secondary-menu-link" href="https://www.instant-gaming.com/fr/promos-du-jour/"> ⚡Promos du jour </a>
+					</button>
+				</nav>
+
+				<div class="menu">
+					<nav class="platform-menu">
+						<button class="platform-menu-button" id="nav-pc">
+							<a class="platform-menu-link" href="#"> PC </a>
+						</button>
+
+						<button class="platform-menu-button" id="nav-playstation">
+							<a class="platform-menu-link" href="#">PlayStation </a>
+						</button>
+
+						<button class="platform-menu-button" id="nav-xbox">
+							<a class="platform-menu-link" href="#">XBOX </a>
+						</button>
+
+						<button class="platform-menu-button" id="nav-nintendo">
+							<a class="platform-menu-link" href="#">Nintendo </a>
+						</button>
+
+						<div class="platform-menu-search" id="search-bar-app">
+							<form id="ig-search-form" action="#" method="get">
+								<div id="ig-search">
+									<input id="ig-header-search-box-input" name="q" autocomplete="off" spellcheck="false" autocapitalize="off" placeholder="Minecraft, RPG, multijoueur..." role="combobox" aria-haspopup="listbox" aria-autocomplete="list" aria-controls="search-autocompletion-listbox" aria-expanded="false" />
+								</div>
+							</form>
+						</div>
+					</nav>
+				</div>
+			</div>
+
+			<div class="header-right">
+				<div id="cart-app">
+					<a class="header-right-link" href="#" title="Aller au panier"><i class="fa-solid fa-cart-shopping"></i></a>
+				</div>
+
+				<div>
+					<a class="header-right-link" href="#" title="profile"><i class="fa-regular fa-circle-user"></i></a>
+				</div>
+                <div>
+                    <button class="header-right-link" id="toggle-theme"><i class="fa-regular fa-sun"></i></button>
+                </div>
+			</div>
+		</header>
+
+		<main class="main-content">
+			<section class="top-banner">
+				<a href="#">
+					<img class="img-banner" src="https://gaming-cdn.com/images/marketing/banners/412/homepage/fr/1920x620/homepage-fr.jpg?v=1796634678" />
+				</a>
+			</section>
+
+			<section class="product-trending">
+				<div class="headline">
+					<a class="title-more" href="#">
+						<h2>Tendances</h2>
+						<i class="fa-solid fa-angle-right"></i>
+					</a>
+				</div>
+
+				<div class="listing-items">
+					<article class="item">
+						<a class="item-link" href="#">
+							<img class="item-cover-img" src="/src/images/slay-the-spire-2-pc-mac-steam-cover.jpg" alt="Slay the Spire 2" />
+							<div class="item-discount">-10%</div>
+						</a>
+
+						<div class="information">
+							<h3 class="item-title">Slay the Spire 2</h3>
+							<p class="item-price">19.99€</p>
+						</div>
+					</article>
+					<article class="item">
+						<a class="item-link" href="#">
+							<img class="item-cover-img" src="/src/images/yakuza-0-pc-steam-cover.jpg" alt="Yakuza 0" />
+							<div class="item-discount">-50%</div>
+						</a>
+						<div class="information">
+							<h3 class="item-title">Yakuza 0</h3>
+							<p class="item-price">9.99€</p>
+						</div>
+					</article>
+					<article class="item">
+						<a class="item-link" href="#">
+							<img class="item-cover-img" src="/src/images/baldur-s-gate-3-pc-jeu-gog-com-cover.jpg" alt="Baldur's Gate 3" />
+							<div class="item-discount">-20%</div>
+						</a>
+
+						<div class="information">
+							<h3 class="item-title">Baldur's Gate 3</h3>
+							<p class="item-price">49.99€</p>
+						</div>
+					</article>
+				</div>
+			</section>
+            
+		</main>
+	</body>
+    <script src="src/script/themeSwap.js"></script>
+</html>
