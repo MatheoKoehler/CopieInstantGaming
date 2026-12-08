@@ -1,0 +1,31 @@
+.product-trending {
+	padding-left: 5%;
+	padding-right: 5%;
+}
+
+.headline {
+	justify-content: space-between;
+	place-self: center;
+	align-items: center;
+	width: 100%;
+	max-width: 1200px;
+	margin-bottom: 40px;
+	display: flex;
+}
+
+.title-more {
+	gap: var(--gap-small);
+	--gap-small: 15px;
+	color: var(--text-color);
+	align-items: center;
+	display: flex;
+	text-decoration: none;
+	font-size: 22px;
+}
+
+.listing-items {
+	display: flex;
+	gap: 20px;
+	flex-wrap: wrap;
+	justify-content: space-around;
+}

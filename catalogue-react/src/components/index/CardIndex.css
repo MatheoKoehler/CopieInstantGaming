@@ -1,0 +1,51 @@
+.item {
+	padding: 10px;
+	width: 100%;
+    max-width: 400px;
+    box-sizing: border-box;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.item-link {
+	text-decoration: none;
+	position: relative;
+    display: block;
+}
+
+.item-cover-img {
+	width: 100%;
+	border-radius: 10px;
+}
+
+.item-discount {
+	background-color: #ff7b00;
+	color: #fff;
+	z-index: 2;
+	border-radius: 7px;
+	padding: 5px 6px 6px 7px;
+	font-weight: 700;
+	position: absolute;
+    bottom: 10px;
+    left: 10px;
+}
+.information {
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+	width: 95%;
+	margin: 0 auto;
+}
+
+.item-title {
+	color: var(--text-color);
+	font-size: 18px;
+	font-weight: 400;
+}
+
+.item-price {
+	color: var(--text-color);
+	font-size: 18px;
+	font-weight: 550;
+}
