@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="fr">
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -10,54 +10,38 @@
 	</head>
 	<body>
 		<header class="header-container">
-			<a href="/index.html" title="Accueil">
+			<a class="logo-link" href="/index.html" title="Accueil">
 				<img class="logo-ig" alt="Logo Instant Gaming" src="/src/images/logo-instant-gaming.svg" />
+				<h1 class="header-title">Achetez vos jeux vidéo moins cher sur PC et consoles</h1>
 			</a>
 			<div class="menu">
 				<nav class="secondary-menu">
-					<button class="secondary-menu-button">
-						<a class="secondary-menu-link" href="https://www.instant-gaming.com/fr/tendances/"> Tendances </a>
-					</button>
+					<a class="secondary-menu-link" href="https://www.instant-gaming.com/fr/tendances/"> Tendances </a>
 
-					<button class="secondary-menu-button">
-						<a class="secondary-menu-link" href="https://www.instant-gaming.com/fr/precommandes/"> Précommandes </a>
-					</button>
+					<a class="secondary-menu-link" href="https://www.instant-gaming.com/fr/precommandes/"> Précommandes </a>
 
-					<button class="secondary-menu-button">
-						<a class="secondary-menu-link" href="https://www.instant-gaming.com/fr/prochaines-sorties/"> Prochaines sorties </a>
-					</button>
+					<a class="secondary-menu-link" href="https://www.instant-gaming.com/fr/prochaines-sorties/"> Prochaines sorties </a>
 
-					<button class="secondary-menu-button">
-						<a class="secondary-menu-link" href="https://www.instant-gaming.com/fr/blog/"> Blog </a>
-					</button>
+					<a class="secondary-menu-link" href="https://www.instant-gaming.com/fr/blog/"> Blog </a>
 
-					<button class="secondary-menu-button">
-						<a class="secondary-menu-link" href="https://www.instant-gaming.com/fr/promos-du-jour/"> ⚡Promos du jour </a>
-					</button>
+					<a class="secondary-menu-link" href="https://www.instant-gaming.com/fr/promos-du-jour/"> ⚡Promos du jour </a>
 				</nav>
 
 				<div class="menu">
 					<nav class="platform-menu">
-						<button class="platform-menu-button" id="nav-pc">
-							<a class="platform-menu-link" href="#"> PC </a>
-						</button>
+						<a class="platform-menu-link" href="#"> PC </a>
 
-						<button class="platform-menu-button" id="nav-playstation">
-							<a class="platform-menu-link" href="#">PlayStation </a>
-						</button>
+						<a class="platform-menu-link" href="#">PlayStation </a>
 
-						<button class="platform-menu-button" id="nav-xbox">
-							<a class="platform-menu-link" href="#">XBOX </a>
-						</button>
+						<a class="platform-menu-link" href="#">XBOX </a>
 
-						<button class="platform-menu-button" id="nav-nintendo">
-							<a class="platform-menu-link" href="#">Nintendo </a>
-						</button>
+						<a class="platform-menu-link" href="#">Nintendo </a>
 
 						<div class="platform-menu-search" id="search-bar-app">
 							<form id="ig-search-form" action="#" method="get">
 								<div id="ig-search">
-									<input id="ig-header-search-box-input" name="q" autocomplete="off" spellcheck="false" autocapitalize="off" placeholder="Minecraft, RPG, multijoueur..." role="combobox" aria-haspopup="listbox" aria-autocomplete="list" aria-controls="search-autocompletion-listbox" aria-expanded="false" />
+									<label for="ig-header-search-box-input" class="search-label"> Rechercher un jeu </label>
+									<input id="ig-header-search-box-input" name="q" autocomplete="off" spellcheck="false" autocapitalize="off" placeholder="Minecraft, RPG, multijoueur..." haspopup="listbox" />
 								</div>
 							</form>
 						</div>
@@ -73,9 +57,9 @@
 				<div>
 					<a class="header-right-link" href="#" title="profile"><i class="fa-regular fa-circle-user"></i></a>
 				</div>
-                <div>
-                    <button class="header-right-link" id="toggle-theme"><i class="fa-regular fa-sun"></i></button>
-                </div>
+				<div>
+					<button class="header-right-link" id="toggle-theme" type="button" aria-label="Changer le thème"><i class="fa-regular fa-sun"></i></button>
+				</div>
 			</div>
 		</header>
 
@@ -129,8 +113,7 @@
 					</article>
 				</div>
 			</section>
-            
 		</main>
 	</body>
-    <script src="src/script/themeSwap.js"></script>
+	<script src="src/script/themeSwap.js"></script>
 </html>

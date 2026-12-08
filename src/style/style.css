@@ -3,6 +3,11 @@
 	--text-color: #ffffff;
 }
 
+.light-mode {
+    --bg-color: white;
+    --text-color: #424141;
+}
+
 body {
 	margin: 0;
 	padding: 0;
@@ -11,35 +16,63 @@ body {
 	color: var(--text-color);
 }
 
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+    outline: 3px solid orange;
+    outline-offset: 3px;
+}
+
 .logo-ig {
 	width: 120px;
 	height: auto;
+}
+
+.header-title {
+	font-size: 14px;
+	font-weight: 400;
+	color: #ffffff;
+	margin: 0;
+	text-decoration: none;
+	overflow-wrap: break-word;
+	max-width: 150px;
+	white-space: normal;
+	text-align: left;
+}
+
+.logo-link {
+	text-decoration: none;
+	display: flex;
+	flex-direction: row;
+	gap: 10px;
 }
 
 .menu {
 	display: flex;
 	gap: 20px;
 	flex-direction: column;
+	justify-content: space-between;
 }
 
-
+	.search-label {
+		display: none;
+	}
 
 .header-right-link:hover {
 	color: #ff7b00;
 }
 
 @media (max-width: 767px) {
-
-    .header-container {
-	display: flex;
-	align-items: center;
-	justify-content: space-around;
-	position: fixed;
-	width: 100%;
-    height: 63px;
-	background-color: rgba(78, 78, 78, 0.7);
-	top: 0;
-}
+	.header-container {
+		display: flex;
+		align-items: center;
+		justify-content: space-around;
+		position: fixed;
+		width: 100%;
+		height: 63px;
+		background-color: rgba(78, 78, 78, 0.7);
+		top: 0;
+	}
 
 	.secondary-menu {
 		display: none;
@@ -47,10 +80,10 @@ body {
 
 	.platform-menu {
 		height: 46px;
-        width: 100%;
+		width: 100%;
 		position: absolute;
 		top: 63px;
-        left: 0;
+		left: 0;
 
 		opacity: 1;
 		visibility: visible;
@@ -58,19 +91,13 @@ body {
 		width: 100%;
 		transition: all 0.2s;
 		display: flex;
-        justify-content: space-around;
-	}
-
-	.platform-menu-button {
-		background-color: transparent;
-		border: none;
-		padding: 10px 15px;
-		cursor: pointer;
+		justify-content: space-around;
 	}
 
 	.platform-menu-link {
 		text-decoration: none;
 		color: #ffffff;
+		padding: 10px 15px;
 	}
 
 	.platform-menu-search {
@@ -78,39 +105,37 @@ body {
 		align-items: center;
 	}
 
-    .header-right {
-	display: flex;
-	gap: 20px;
-	align-items: center;
-}
+	.header-right {
+		display: flex;
+		gap: 20px;
+		align-items: center;
+	}
 
-.header-right-link {
-	text-decoration: none;
-	color: white;
-	font-size: 20px;
-	background-color: transparent;
-	border: none;
-}
+	.header-right-link {
+		text-decoration: none;
+		color: white;
+		font-size: 20px;
+		background-color: transparent;
+		border: none;
+	}
 
-.img-banner {
-    width: 100%;
-    height: auto;
-    object-fit: cover;
-}
-
+	.img-banner {
+		width: 100%;
+		height: auto;
+		object-fit: cover;
+	}
 }
 
 @media (min-width: 768px) {
-
-    .header-container {
-	display: flex;
-	align-items: center;
-	justify-content: space-around;
-	position: fixed;
-	width: 100%;
-	background-color: rgba(78, 78, 78, 0.7);
-	top: 0;
-}
+	.header-container {
+		display: flex;
+		align-items: center;
+		justify-content: space-around;
+		position: fixed;
+		width: 100%;
+		background-color: rgba(78, 78, 78, 0.7);
+		top: 0;
+	}
 
 	.secondary-menu {
 		display: flex;
@@ -118,17 +143,10 @@ body {
 		flex-direction: row;
 	}
 
-	.secondary-menu-button {
-		background-color: transparent;
-
-		border: none;
-		padding: 10px 15px;
-		cursor: pointer;
-	}
-
 	.secondary-menu-link {
 		text-decoration: none;
 		color: #ffffff;
+		padding: 10px 15px;
 	}
 
 	.platform-menu {
@@ -141,16 +159,10 @@ body {
 		height: 50px;
 	}
 
-	.platform-menu-button {
-		background-color: transparent;
-		border: none;
-		padding: 10px 15px;
-		cursor: pointer;
-	}
-
 	.platform-menu-link {
 		text-decoration: none;
 		color: #ffffff;
+		padding: 15px 15px;
 	}
 
 	.platform-menu-search {
@@ -158,26 +170,26 @@ body {
 		align-items: center;
 	}
 
-    .header-right {
-	display: flex;
-	gap: 20px;
-	align-items: center;
-}
+	.header-right {
+		display: flex;
+		gap: 20px;
+		align-items: center;
+	}
 
-.header-right-link {
-	text-decoration: none;
-	color: white;
-	font-size: 40px;
-	background-color: transparent;
-	border: none;
-}
+	.header-right-link {
+		text-decoration: none;
+		color: white;
+		font-size: 40px;
+		background-color: transparent;
+		border: none;
+	}
 
-.img-banner {
-	width: 100%;
-}
-}
+	.img-banner {
+		width: 100%;
+	}
 
 
+}
 
 .product-trending {
 	padding-left: 5%;
@@ -213,7 +225,9 @@ body {
 
 .item {
 	padding: 10px;
-	width: 400px;
+	width: 100%;
+    max-width: 400px;
+    box-sizing: border-box;
 	display: flex;
 	flex-direction: column;
 	align-items: center;
@@ -221,6 +235,8 @@ body {
 
 .item-link {
 	text-decoration: none;
+	position: relative;
+    display: block;
 }
 
 .item-cover-img {
@@ -236,7 +252,8 @@ body {
 	padding: 5px 6px 6px 7px;
 	font-weight: 700;
 	position: absolute;
-	bottom: -50px;
+    bottom: 10px;
+    left: 10px;
 }
 .information {
 	display: flex;
