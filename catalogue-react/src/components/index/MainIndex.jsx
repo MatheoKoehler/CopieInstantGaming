@@ -1,12 +1,11 @@
 import "./MainIndex.css";
 import FilterIndex from "./FilterIndex";
 
-import categories from "../../data/categorie";
 import CardIndex from "./CardIndex";
 
 
-export default function MainIndex({ jeux, categorie, setCategorie, prixTotal }) {
-	
+export default function MainIndex({ jeux, categories, setCategorie, prixTotal }) {
+
 	return (
 		<section className="product-trending">
 			<div className="headline">

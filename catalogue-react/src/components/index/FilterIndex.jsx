@@ -11,8 +11,8 @@ export default function FilterIndex({ categories, onCategorieChange, categorie }
 					Tous
 				</option>
 				{categories.map((category) => (
-					<option className="filter-option" key={category.value} value={category.value}>
-						{category.label}
+					<option className="filter-option" key={category.index} value={category.nom}>
+						{category.nom}
 					</option>
 				))}
 			</select>
