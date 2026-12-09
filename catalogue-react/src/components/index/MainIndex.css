@@ -29,3 +29,10 @@
 	flex-wrap: wrap;
 	justify-content: space-around;
 }
+
+.total-price {
+	text-align: right;
+	margin-top: 20px;
+	font-size: 18px;
+	font-weight: bold;
+}

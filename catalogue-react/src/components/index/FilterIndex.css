@@ -1,0 +1,16 @@
+.filter {
+	display: flex;
+	flex-direction: column;
+	margin-bottom: 1rem;
+}
+
+.filter label {
+	margin-bottom: 0.5rem;
+	font-weight: bold;
+}
+
+.filter select {
+	padding: 0.5rem;
+	border: 1px solid #ccc;
+	border-radius: 4px;
+}

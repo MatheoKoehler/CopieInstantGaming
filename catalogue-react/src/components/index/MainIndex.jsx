@@ -1,9 +1,11 @@
 import "./MainIndex.css";
+import FilterIndex from "./FilterIndex";
 
+import categories from "../../data/categorie";
 import CardIndex from "./CardIndex";
-import jeux from "../../data/produits";
 
-export default function MainIndex() {
+
+export default function MainIndex({ jeux, categorie, setCategorie, prixTotal }) {
 	
 	return (
 		<section className="product-trending">
@@ -13,17 +15,17 @@ export default function MainIndex() {
 					<i className="fa-solid fa-angle-right"></i>
 				</a>
 
-				<select id="categorie">
-					<option value="all">Tous</option>
-					<option value="tour par tour">Tour par tour</option>
-					<option value="action">Action</option>
-				</select>
+				<FilterIndex categories={categories} onCategorieChange={(value) => setCategorie(value)} />
+				
 			</div>
 
 			<div id="list-trending-items" className="listing-items">
                 {jeux.map((article) => (
                     <CardIndex key={article.index} article={article} />
                 ))}
+            </div>
+            <div className="total-price">
+                <p>Prix total : {prixTotal} €</p>
             </div>
 		</section>
 	);

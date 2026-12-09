@@ -3,7 +3,7 @@ export default function CardIndex({ article }) {
 	return (
 		<div className="item">
 			<a className="item-link" href="#">
-				<img className="item-cover-img" src={`${article.image}`} alt={article.nom} />
+				<img className="item-cover-img" src={`${article.image}`} alt={`cover ${article.nom}`} />
 				<div className="item-discount">-{article.discount}%</div>
 			</a>
 			<div className="information">

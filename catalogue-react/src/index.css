@@ -5,8 +5,8 @@
 }
 
 .light-mode {
-    --bg-color: white;
-    --text-color: #424141;
+	--bg-color: white;
+	--text-color: #424141;
 	--header-bg-color: rgba(255, 255, 255, 0.7);
 }
 
@@ -21,6 +21,6 @@ body {
 a:focus-visible,
 button:focus-visible,
 input:focus-visible {
-    outline: 3px solid orange;
-    outline-offset: 3px;
+	outline: 3px solid orange;
+	outline-offset: 3px;
 }

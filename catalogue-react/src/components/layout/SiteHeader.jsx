@@ -1,4 +1,6 @@
 import "./SiteHeader.css";
+import "./ThemeToggle" ;
+import ThemeToggle from "./ThemeToggle";
 
 export default function SiteHeader() {
 	return (
@@ -33,8 +35,8 @@ export default function SiteHeader() {
 						<div className="platform-menu-search" id="search-bar-app">
 							<form id="ig-search-form" action="#" method="get">
 								<div id="ig-search">
-									<label for="ig-header-search-box-input" className="search-label"> Rechercher un jeu </label>
-									<input id="ig-header-search-box-input" name="q" autocomplete="off" spellcheck="false" autocapitalize="off" placeholder="Minecraft, RPG, multijoueur..." haspopup="listbox" />
+									<label htmlFor="ig-header-search-box-input" className="search-label"> Rechercher un jeu </label>
+									<input id="ig-header-search-box-input" name="q" autoComplete="off" spellCheck="false" autoCapitalize="off" placeholder="Minecraft, RPG, multijoueur..." haspopup="listbox" />
 								</div>
 							</form>
 						</div>
@@ -50,9 +52,7 @@ export default function SiteHeader() {
 				<div>
 					<a className="header-right-link" href="#" title="profile"><i className="fa-regular fa-circle-user"></i></a>
 				</div>
-				<div>
-					<button className="header-right-link" id="toggle-theme" type="button" aria-label="Changer le thème"><i className="fa-regular fa-sun"></i></button>
-				</div>
+				<ThemeToggle />
 			</div>
 		</header>
     );
